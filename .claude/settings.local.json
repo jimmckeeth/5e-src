@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls E:/Jim/Documents/Git/5etools-2014-src/js/utils*)"
+    ]
+  }
+}
