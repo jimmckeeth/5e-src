@@ -9,32 +9,36 @@ def normalize_name(name):
         name = name[4:].strip()
     return name
 
-def load_urls():
+def load_urls(base_dir):
     urls = {}
-    
-    source_files = {
-        'D&D wiki': ('deities/dungeonsdragons-deities.csv', 'deity', 'url'),
-        'Forgotten Realms wiki': ('deities/forgottenrealms-deities.csv', 'diety', 'URL'),
-        'Critical Role wiki': ('deities/criticalroll-deities.csv', 'deity', 'url'),
-        'Dragonlance wiki': ('deities/dragonlance-deities.csv', 'deity', 'url'),
-        'Eberron wiki': ('deities/eberron-deities.csv', 'deity', 'url'),
-        'Greyhawk wiki': ('deities/greyhawk-deities.csv', 'deity', 'url'),
-        'Spelljammer wiki': ('deities/spelljammer-deities.csv', 'deity', 'url'),
-        'Wikipedia': ('deities/wikipedia-deities.csv', 'name', 'link')
+
+    link_columns = {
+        'forgottenrealms-link': 'Forgotten Realms wiki',
+        'dungeonsdragons-link': 'D&D wiki',
+        'criticalrole-link': 'Critical Role wiki',
+        'dragonlance-link': 'Dragonlance wiki',
+        'eberron-link': 'Eberron wiki',
+        'greyhawk-link': 'Greyhawk wiki',
+        'spelljammer-link': 'Spelljammer wiki',
+        'wikipedia-link': 'Wikipedia',
     }
 
-    for src_name, (file_path, name_col, url_col) in source_files.items():
-        if os.path.exists(file_path):
-            with open(file_path, 'r', encoding='utf-8') as f:
-                reader = csv.DictReader(f)
-                for row in reader:
-                    name = row.get(name_col)
-                    url = row.get(url_col)
-                    if name and url:
-                        key = normalize_name(name)
-                        if key not in urls: urls[key] = []
-                        if (src_name, url.strip()) not in urls[key]:
-                            urls[key].append((src_name, url.strip()))
+    csv_path = os.path.join(base_dir, 'deities.csv')
+    if os.path.exists(csv_path):
+        with open(csv_path, 'r', encoding='utf-8-sig') as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                name = row.get('name')
+                if not name:
+                    continue
+                key = normalize_name(name)
+                if key not in urls:
+                    urls[key] = []
+                for col, src_name in link_columns.items():
+                    url = row.get(col, '').strip()
+                    if url and (src_name, url) not in urls[key]:
+                        urls[key].append((src_name, url))
+
     return urls
 
 def clean_tag(text):
@@ -87,9 +91,10 @@ def parse_entries(entries):
     return "\n\n".join(text)
 
 def main():
-    urls = load_urls()
-    
-    deities_json_path = os.path.join('deities', 'deities.json')
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    urls = load_urls(base_dir)
+
+    deities_json_path = os.path.join(base_dir, 'deities.json')
     if not os.path.exists(deities_json_path):
         print(f"Error: {deities_json_path} not found.")
         return
@@ -123,7 +128,7 @@ def main():
         if 'symbol' in d: m['symbols'].add(d['symbol'])
         if 'entries' in d: m['entries'].extend(d['entries'])
 
-    with open('deities/deities.md', 'w', encoding='utf-8') as f:
+    with open(os.path.join(base_dir, 'deities.md'), 'w', encoding='utf-8') as f:
         f.write("# Deities\n\n")
         for name in sorted(merged.keys()):
             m = merged[name]

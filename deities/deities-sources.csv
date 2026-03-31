@@ -1,4 +1,4 @@
-name,url,source
+﻿name,url,source
 Boccob,https://dungeonsdragons.fandom.com/wiki/Boccob,dungeonsdragons
 Corellon Larethian,https://dungeonsdragons.fandom.com/wiki/Corellon_Larethian,dungeonsdragons
 Garl Glittergold,https://dungeonsdragons.fandom.com/wiki/Garl_Glittergold,dungeonsdragons
@@ -778,6 +778,7 @@ Zocho,https://forgottenrealms.fandom.com/wiki/Zocho,forgottenrealms
 Zorquan,https://forgottenrealms.fandom.com/wiki/Zorquan,forgottenrealms
 Zotha,https://forgottenrealms.fandom.com/wiki/Zotha,forgottenrealms
 Zuggtmoy,https://forgottenrealms.fandom.com/wiki/Zuggtmoy,forgottenrealms
+Darahl Tilvenar,https://forgottenrealms.fandom.com/wiki/Darahl_Firecloak,forgottenrealms
 Avandra,https://criticalrole.fandom.com/wiki/Avandra,criticalroll
 Bahamut,https://criticalrole.fandom.com/wiki/Bahamut,criticalroll
 Corellon,https://criticalrole.fandom.com/wiki/Corellon,criticalroll
@@ -809,6 +810,9 @@ Cathas,https://criticalrole.fandom.com/wiki/Cathas,criticalroll
 Orcus,https://criticalrole.fandom.com/wiki/Orcus,criticalroll
 Graz'zt,https://criticalrole.fandom.com/wiki/Graz%27zt,criticalroll
 Arms of the Betrayers,https://criticalrole.fandom.com/wiki/Arms_of_the_Betrayers,criticalroll
+Ceratos,https://criticalrole.fandom.com/wiki/Ceratos,criticalroll
+Naviask,https://criticalrole.fandom.com/wiki/Naviask,criticalroll
+Xalicas,https://criticalrole.fandom.com/wiki/Xalicas,criticalroll
 Paladine,https://dragonlance.fandom.com/wiki/Paladine,dragonlance
 Mishakal,https://dragonlance.fandom.com/wiki/Mishakal,dragonlance
 Majere,https://dragonlance.fandom.com/wiki/Majere,dragonlance
@@ -1055,3 +1059,4 @@ Thor,https://en.wikipedia.org/wiki/Thor,wikipedia
 Ulaa,https://en.wikipedia.org/wiki/Greyhawk_deities,wikipedia
 Uller,https://en.wikipedia.org/wiki/Ullr,wikipedia
 Ye'Cind,https://en.wikipedia.org/wiki/List_of_Greyhawk_deities,wikipedia
+Rill Cleverthrush,https://realmofadventure.fandom.com/wiki/Rill_Cleverthrush,other

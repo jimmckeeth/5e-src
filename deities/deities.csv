@@ -1,4 +1,4 @@
-name,pantheon,alignment,title,symbol,domains,altNames,forgottenrealms-link,dungeonsdragons-link,criticalrole-link,dragonlance-link,eberron-link,greyhawk-link,spelljammer-link,wikipedia-link
+﻿name,pantheon,alignment,title,symbol,domains,altNames,forgottenrealms-link,dungeonsdragons-link,criticalrole-link,dragonlance-link,eberron-link,greyhawk-link,spelljammer-link,wikipedia-link
 Abbathor,Dwarven,NE,God of greed,"Jeweled dagger, point down, Jeweled dagger, point-down",Trickery,,https://forgottenrealms.fandom.com/wiki/Abbathor,https://dungeonsdragons.fandom.com/wiki/Abbathor,,,,,https://spelljammer.fandom.com/wiki/Abbathor,
 Aegir,Norse,NE,God of the sea and storms,Rough ocean waves,Tempest,,,,,,,,,https://en.wikipedia.org/wiki/%C3%86gir
 Aerdrie Faenya,Elven,CG,Goddess of the sky,Bird silhouetted against a cloud,"Life, Tempest, Trickery",,https://forgottenrealms.fandom.com/wiki/Aerdrie_Faenya,https://dungeonsdragons.fandom.com/wiki/Aerdrie_Faenya,,,,,https://spelljammer.fandom.com/wiki/Aerdrie_Faenya,
@@ -48,7 +48,7 @@ Brandobaris,Halfling,N,God of thievery and adventure,Halfling footprint,Trickery
 Brigantia,Celtic,NG,Goddess of rivers and livestock,Footbridge,Life,,,,,,,,,https://en.wikipedia.org/wiki/Brigantia_%28goddess%29
 Callarduran Smoothhands,"Gnome, Gnomish",N,God of mining and carving stone,"Golden signet ring with six pointed star, Golden signet ring with six-pointed star","Knowledge, Nature",,https://forgottenrealms.fandom.com/wiki/Callarduran_Smoothhands,https://dungeonsdragons.fandom.com/wiki/Callarduran_Smoothhands,,,,,,
 Celestian,Greyhawk,N,God of stars and wanderers,Arc of seven stars inside a circle,"Knowledge, Twilight",,https://forgottenrealms.fandom.com/wiki/Celestian,https://dungeonsdragons.fandom.com/wiki/Celestian,,,,https://greyhawk.fandom.com/wiki/Celestian,https://spelljammer.fandom.com/wiki/Celestian,
-Ceratos,Exandria,CN,,Three mismatched eyes surrounded by teeth,"Knowledge, Tempest",,,,,,,,,
+Ceratos,Exandria,CN,,Three mismatched eyes surrounded by teeth,"Knowledge, Tempest",,,,https://criticalrole.fandom.com/wiki/Ceratos,,,,,
 Charmalaine,Halfling,N,,Burning boot print,Trickery,,,,,,,,,https://en.wikipedia.org/wiki/List_of_Greyhawk_deities
 Chauntea,"Faerûnian, Forgotten Realms",NG,Goddess of agriculture,Sheaf of grain or a blooming rose over grain,Life,"The Grain Goddess, The Great Mother",https://forgottenrealms.fandom.com/wiki/Chauntea,,,,,,https://spelljammer.fandom.com/wiki/Chauntea,
 Chemosh,Dragonlance,LE,God of the undead,Yellow skull,Death,,,,,https://dragonlance.fandom.com/wiki/Chemosh,,,https://spelljammer.fandom.com/wiki/Chemosh,
@@ -59,7 +59,7 @@ Corellon Larethian,"Elven, Nonhuman",CG,"Elf deity of art and magic, God of art 
 Cults of the Dragon Below,Eberron,NE,Deities of madness,Varies,Trickery,,,,,,https://eberron.fandom.com/wiki/Cults_of_the_Dragon_Below,,,
 Cyric,"Faerûnian, Forgotten Realms",CE,God of lies,White jawless skull on black or purple sunburst,Trickery,"The Dark Sun, The Prince of Lies",https://forgottenrealms.fandom.com/wiki/Cyric,,,,,,https://spelljammer.fandom.com/wiki/Cyric,
 Cyrrollalee,Halfling,LG,Goddess of hearth and home,An open door,"Life, Peace",,https://forgottenrealms.fandom.com/wiki/Cyrrollalee,https://dungeonsdragons.fandom.com/wiki/Cyrrollalee,,,,,https://spelljammer.fandom.com/wiki/Cyrrollalee,
-Darahl Tilvenar,Elven,LN,,Flame between hands,"Forge, Light",,,,,,,,,
+Darahl Tilvenar,Elven,LN,,Flame between hands,"Forge, Light",,https://forgottenrealms.fandom.com/wiki/Darahl_Firecloak,,,,,,,
 Deep Duerra,"Duergar, Dwarven",LE,Duergar goddess of conquest and psionics,Mind flayer skull,"Arcana, Knowledge, War",,https://forgottenrealms.fandom.com/wiki/Deep_Duerra,,,,,,,
 Deep Sashelas,"Elven, Nonhuman",CG,"Elf god of the sea, God of the sea",Dolphin,"Knowledge, Nature, Tempest",,https://forgottenrealms.fandom.com/wiki/Deep_Sashelas,https://dungeonsdragons.fandom.com/wiki/Deep_Sashelas,,,,,,
 Demeter,Greek,NG,Goddess of agriculture,Mare's head,Life,,https://forgottenrealms.fandom.com/wiki/Demeter,,,,,,https://spelljammer.fandom.com/wiki/Demeter,
@@ -186,7 +186,7 @@ Myrkul,"Faerûnian, Forgotten Realms",NE,God of death,White human skull,Death,"O
 Mystra,"Faerûnian, Forgotten Realms",NG,Goddess of magic,"Circle of seven stars, nine stars encircling a flowing red mist, or a single star, Circle of seven stars, or nine stars encircling a flowing red mist, or a single star","Arcana, Knowledge","Our Lady of Spells, The Lady of Mysteries, The Mother of All Magic",https://forgottenrealms.fandom.com/wiki/Mystra,,,,,,,
 Mythrien Sarath,Elven,CG,,Row of three intertwined rings,"Arcana, Forge, Knowledge",,https://forgottenrealms.fandom.com/wiki/Mythrien_Sarath,,,,,,,
 Naralis Analor,Elven,NG,,White dove,"Grave, Life",,https://forgottenrealms.fandom.com/wiki/Naralis_Analor,,,,,,,
-Naviask,Exandria,NG,,Wreath of flowers shaped into demon horns,"Life, Nature",,,,,,,,,
+Naviask,Exandria,NG,,Wreath of flowers shaped into demon horns,"Life, Nature",,,,https://criticalrole.fandom.com/wiki/Naviask,,,,,
 Nebelun,"Gnome, Gnomish",CG,God of invention and luck,"Bellows and a lizard tail, Bellows and lizard tail","Forge, Knowledge, Trickery",,,,,,,,,https://en.wikipedia.org/wiki/Gnome_%28Dungeons_%26_Dragons%29
 Nephthys,Egyptian,CG,Goddess of death and grief,Horns around a lunar disk,Death,,https://forgottenrealms.fandom.com/wiki/Nephthys,,,,,,,
 Nerull,Greyhawk,NE,God of death,Skull with either a sickle or a scythe,Death,,,https://dungeonsdragons.fandom.com/wiki/Nerull,,,,https://greyhawk.fandom.com/wiki/Nerull,,
@@ -307,7 +307,7 @@ Vesh,Exandria,NE,the Bloody Siren,Crimson ring hanging from a chain,"Death, Life
 Vhaeraun,Drow,CE,God of thieves,Black mask with blue glass lenses inset over eyes,"Trickery, War",,https://forgottenrealms.fandom.com/wiki/Vhaeraun,https://dungeonsdragons.fandom.com/wiki/Vhaeraun,,,,,,
 Waukeen,"Faerûnian, Forgotten Realms",N,Goddess of trade,Upright coin with Waukeen's profile facing left,"Knowledge, Trickery","Our Lady of Gold, The Coinmaiden, The Merchant's Friend",https://forgottenrealms.fandom.com/wiki/Waukeen,,,,,,,
 Wee Jas,Greyhawk,LN,Goddess of magic and death,Red skull in front of fireball,"Arcana, Death, Grave, Knowledge, Order",,,https://dungeonsdragons.fandom.com/wiki/Wee_Jas,,,,https://greyhawk.fandom.com/wiki/Wee_Jas,,
-Xalicas,Exandria,LG,,Single blackened wing,"Life, Light",,,,,,,,,
+Xalicas,Exandria,LG,,Single blackened wing,"Life, Light",,,,https://criticalrole.fandom.com/wiki/Xalicas,,,,,
 Ye'Cind,Elven,CG,,Recorder,"Life, Trickery",,,,,,,,,https://en.wikipedia.org/wiki/List_of_Greyhawk_deities
 Yondalla,"Halfling, Nonhuman",LG,"Goddess of fertility and protection, Halfling goddess of fertility and protection","Cornucopia, Cornucopia on a shield, Shield","Life, Twilight",,https://forgottenrealms.fandom.com/wiki/Yondalla,https://dungeonsdragons.fandom.com/wiki/Yondalla,,,,,,
 Yurtrus,Orc,NE,"God of death and disease, the White Hand","White hand, palm outward",Death,,https://forgottenrealms.fandom.com/wiki/Yurtrus,https://dungeonsdragons.fandom.com/wiki/Yurtrus,,,,,,

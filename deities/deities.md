@@ -1,7 +1,7 @@
 # Deities
 
 ## Abbathor
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Abbathor) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Abbathor) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Abbathor)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Abbathor) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Abbathor) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Abbathor)
 
 - **Pantheon**: Dwarven
 - **Alignment**: NE
@@ -29,7 +29,7 @@ Abbathor is the only advocate for change within the dwarven pantheon. He can ins
 ---
 
 ## Aerdrie Faenya
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Aerdrie_Faenya) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Aerdrie_Faenya) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Aerdrie_Faenya)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Aerdrie_Faenya) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Aerdrie_Faenya) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Aerdrie_Faenya)
 
 - **Pantheon**: Elven
 - **Alignment**: CG
@@ -227,7 +227,7 @@ Will of the Talon|EGW. This war pick bears the mark of Tiamat and makes the wiel
 ---
 
 ## Arvoreen
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Arvoreen) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Arvoreen) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Arvoreen)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Arvoreen) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Arvoreen) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Arvoreen)
 
 - **Pantheon**: Halfling
 - **Alignment**: LG
@@ -253,7 +253,7 @@ Cooperation is a fundamental principle in how halflings fend off their enemies. 
 ---
 
 ## Asmodeus
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Asmodeus) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Asmodeus) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Asmodeus)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Asmodeus) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Asmodeus) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Asmodeus)
 
 - **Pantheon**: Dawn War, Exandria, Faerûnian
 - **Alignment**: LE
@@ -487,7 +487,7 @@ Temples dedicated to Azuth are scarce, and clerics of the deity are extremely ra
 ---
 
 ## Baervan Wildwanderer
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Baervan_Wildwanderer) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Baervan_Wildwanderer) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Baervan_Wildwanderer)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Baervan_Wildwanderer) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Baervan_Wildwanderer) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Baervan_Wildwanderer)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: NG
@@ -503,7 +503,7 @@ Baervan can sing every bird's song, knows every type of plant that has ever grow
 ---
 
 ## Bahamut
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Bahamut) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Bahamut) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Bahamut) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Bahamut)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Bahamut) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Bahamut) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Bahamut) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Bahamut)
 
 - **Pantheon**: Dawn War, Exandria, Nonhuman
 - **Alignment**: LG
@@ -535,7 +535,7 @@ Bahamut's holy day is called Embertide, and is celebrated on the fifth day of Du
 ---
 
 ## Bahgtru
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Bahgtru) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Bahgtru)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Bahgtru) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Bahgtru)
 
 - **Pantheon**: Orc
 - **Alignment**: LE
@@ -621,7 +621,7 @@ At many times and in many places in Faerûn, the faithful of Bane have been seen
 ---
 
 ## Baravar Cloakshadow
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Baravar_Cloakshadow) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Baravar_Cloakshadow)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Baravar_Cloakshadow) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Baravar_Cloakshadow)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: NG
@@ -668,7 +668,7 @@ Forest gnomes and deep gnomes owe their innate magical abilities to Baravar, and
 ---
 
 ## Berronar Truesilver
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Berronar_Truesilver) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Berronar_Truesilver) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Berronar_Truesilver)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Berronar_Truesilver) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Berronar_Truesilver) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Berronar_Truesilver)
 
 - **Pantheon**: Dwarven
 - **Alignment**: LG
@@ -749,7 +749,7 @@ Murder cults of Bhaal have arisen in the past, each led by a charismatic, self-s
 ---
 
 ## Blibdoolpoolp
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Blibdoolpoolp) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Blibdoolpoolp)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Blibdoolpoolp) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Blibdoolpoolp)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: NE
@@ -798,7 +798,7 @@ Called the Bard King, Branchala is the god of music, poetry, and the inner beaut
 ---
 
 ## Brandobaris
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Brandobaris) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Brandobaris) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Brandobaris)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Brandobaris) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Brandobaris) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Brandobaris)
 
 - **Pantheon**: Halfling
 - **Alignment**: N
@@ -826,7 +826,7 @@ Although he never seems to rest in his travels, Brandobaris always has time to r
 ---
 
 ## Callarduran Smoothhands
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Callarduran_Smoothhands) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Callarduran_Smoothhands)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Callarduran_Smoothhands) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Callarduran_Smoothhands)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: N
@@ -842,7 +842,7 @@ Callarduran earned his moniker when, after stealing the heart of Ogrémoch, he r
 ---
 
 ## Celestian
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Celestian) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Celestian) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Celestian) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Celestian)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Celestian) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Celestian) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Celestian) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Celestian)
 
 - **Pantheon**: Greyhawk
 - **Alignment**: N
@@ -852,7 +852,7 @@ Callarduran earned his moniker when, after stealing the heart of Ogrémoch, he r
 
 ---
 
-## Ceratos
+## [Ceratos](https://criticalrole.fandom.com/wiki/Ceratos)
 
 - **Pantheon**: Exandria
 - **Alignment**: CN
@@ -1052,7 +1052,7 @@ Cyric's church works openly in Amn, where the citizens espouse the principles of
 ---
 
 ## Cyrrollalee
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Cyrrollalee) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Cyrrollalee) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Cyrrollalee)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Cyrrollalee) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Cyrrollalee) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Cyrrollalee)
 
 - **Pantheon**: Halfling
 - **Alignment**: LG
@@ -1071,7 +1071,7 @@ Cyrrollalee returned a hero, and from that day forward all the townsfolk remembe
 
 ---
 
-## Darahl Tilvenar
+## [Darahl Tilvenar](https://forgottenrealms.fandom.com/wiki/Darahl_Firecloak)
 
 - **Pantheon**: Elven
 - **Alignment**: LN
@@ -1099,7 +1099,7 @@ The priests of Deep Duerra maintain a training ground and armory inside each due
 ---
 
 ## Deep Sashelas
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Deep_Sashelas) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Deep_Sashelas)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Deep_Sashelas) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Deep_Sashelas)
 
 - **Pantheon**: Elven, Nonhuman
 - **Alignment**: CG
@@ -1240,7 +1240,7 @@ Dol Dorn is the Sovereign of Strength and Steel. He is the patron of the common 
 ---
 
 ## Dumathoin
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Dumathoin) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Dumathoin) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Dumathoin)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Dumathoin) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Dumathoin) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Dumathoin)
 
 - **Pantheon**: Dwarven
 - **Alignment**: N
@@ -1262,7 +1262,7 @@ Dol Dorn is the Sovereign of Strength and Steel. He is the patron of the common 
 ---
 
 ## Eadro
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Merfolk) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Eadro)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Eadro) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Merfolk)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: N
@@ -1593,7 +1593,7 @@ Your piety score to Erebos decreases if you diminish Erebos's influence in the w
 ---
 
 ## Erevan Ilesere
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Erevan_Ilesere) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Erevan_Ilesere) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Erevan_Ilesere)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Erevan_Ilesere) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Erevan_Ilesere) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Erevan_Ilesere)
 
 - **Pantheon**: Elven
 - **Alignment**: CN
@@ -1627,7 +1627,7 @@ The denizens of several domains worship an aloof god known as Ezra. Depicted as 
 ---
 
 ## Fenmarel Mestarine
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Fenmarel_Mestarine) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Fenmarel_Mestarine)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Fenmarel_Mestarine) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Fenmarel_Mestarine)
 
 - **Pantheon**: Elven
 - **Alignment**: CN
@@ -1650,7 +1650,7 @@ The denizens of several domains worship an aloof god known as Ezra. Depicted as 
 ---
 
 ## Flandal Steelskin
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Flandal_Steelskin) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Flandal_Steelskin) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Flandal_Steelskin)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Flandal_Steelskin) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Flandal_Steelskin) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Flandal_Steelskin)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: NG
@@ -1716,7 +1716,7 @@ The legends of Flandal portray him not only as the god of metalcraft, but also o
 ---
 
 ## Gaerdal Ironhand
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Gaerdal_Ironhand) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Gaerdal_Ironhand) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Gaerdal_Ironhand)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: LG
@@ -1734,7 +1734,7 @@ Gnomes build their homes in hidden and defensible places because Gaerdal teaches
 ---
 
 ## Garl Glittergold
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Garl_Glittergold) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Garl_Glittergold)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Garl_Glittergold) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Garl_Glittergold)
 
 - **Pantheon**: Gnome, Gnomish, Nonhuman
 - **Alignment**: LG
@@ -1836,7 +1836,7 @@ The center of Gond's worship on the Sword Coast lies in Baldur's Gate, where the
 ---
 
 ## Grolantor
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Grolantor) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Grolantor)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Grolantor) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Grolantor)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: CE
@@ -1857,7 +1857,7 @@ The center of Gond's worship on the Sword Coast lies in Baldur's Gate, where the
 ---
 
 ## Gruumsh
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Gruumsh) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Gruumsh) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Gruumsh)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Gruumsh) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Gruumsh) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Gruumsh)
 
 - **Pantheon**: Dawn War, Exandria, Nonhuman, Orc
 - **Alignment**: CE
@@ -1962,7 +1962,7 @@ Habbakuk, known as the Fisher King, oversees animal life, the sea, and the balan
 ---
 
 ## Hanali Celanil
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Hanali_Celanil) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Hanali_Celanil)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Hanali_Celanil) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Hanali_Celanil)
 
 - **Pantheon**: Elven
 - **Alignment**: CG
@@ -2294,7 +2294,7 @@ Hoar became a member of the Faerûnian pantheon when his worship extended beyond
 ---
 
 ## Hruggek
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Hruggek) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Hruggek)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Hruggek) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Hruggek)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: CE
@@ -2325,7 +2325,7 @@ Most folk deeply respect the work and the sacrifice of Ilmater's faith, and lend
 ---
 
 ## Ilneval
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Ilneval) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Ilneval)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Ilneval) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Ilneval)
 
 - **Pantheon**: Orc
 - **Alignment**: LE
@@ -2872,7 +2872,7 @@ Your piety score to Keranos decreases if you diminish Keranos's influence in the
 ---
 
 ## Kiaransalee
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Kiaransalee) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Kiaransalee)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Kiaransalee) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Kiaransalee)
 
 - **Pantheon**: Drow
 - **Alignment**: CE
@@ -3204,7 +3204,7 @@ Kruphix doesn't care about the righteousness of a cause, only about upholding im
 ---
 
 ## Kurtulmak
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Kurtulmak) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Kurtulmak)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Kurtulmak) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Kurtulmak)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: LE
@@ -3215,7 +3215,7 @@ Kruphix doesn't care about the righteousness of a cause, only about upholding im
 ---
 
 ## Labelas Enoreth
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Labelas_Enoreth) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Labelas_Enoreth)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Labelas_Enoreth) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Labelas_Enoreth)
 
 - **Pantheon**: Elven
 - **Alignment**: CG
@@ -3262,7 +3262,7 @@ Duergar don't worship Laduguer in any traditional way; their communities include
 ---
 
 ## Laogzed
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Laogzed) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Laogzed)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Laogzed) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Laogzed)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: CE
@@ -3336,7 +3336,7 @@ Lliira's followers aren't frivolous, however. To them, divine joy is a very real
 ---
 
 ## Lolth
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Lolth) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Lolth) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Lolth)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Lolth) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Lolth) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Lolth)
 
 - **Pantheon**: Dawn War, Drow, Exandria, Nonhuman
 - **Alignment**: CE
@@ -3425,7 +3425,7 @@ Lunitari, the god of neutral magic and illusions, is patron of the Mages of High
 ---
 
 ## Luthic
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Luthic) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Luthic)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Luthic) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Luthic)
 
 - **Pantheon**: Orc
 - **Alignment**: LE
@@ -3448,7 +3448,7 @@ Along with protecting the young and the tribe's food stores, the worshipers of L
 ---
 
 ## Maglubiyet
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Maglubiyet) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Maglubiyet)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Maglubiyet) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Maglubiyet)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: LE
@@ -3590,7 +3590,7 @@ Melora's holy day is Wild's Grandeur, which is celebrated on the vernal equinox,
 ---
 
 ## Merrshaulk
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Merrshaulk) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Merrshaulk)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Merrshaulk) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Merrshaulk)
 
 - **Pantheon**: Yuan-ti
 
@@ -3765,7 +3765,7 @@ Your piety score to Mogis decreases if you diminish Mogis's influence in the wor
 ---
 
 ## Moradin
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Moradin) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Moradin) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Moradin)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Moradin) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Moradin) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Moradin)
 
 - **Pantheon**: Dawn War, Dwarven, Exandria, Nonhuman
 - **Alignment**: LG
@@ -3897,7 +3897,7 @@ The faith of Mystra is pervasive in Faerûn, which is to be expected for a land 
 
 ---
 
-## Naviask
+## [Naviask](https://criticalrole.fandom.com/wiki/Naviask)
 
 - **Pantheon**: Exandria
 - **Alignment**: NG
@@ -4233,7 +4233,7 @@ Paladine is known as the Father of Good, the Master of Law, the Platinum Dragon,
 ---
 
 ## Pelor
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Pelor) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Pelor) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Pelor) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Pelor)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Pelor) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Pelor) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Pelor) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Pelor)
 
 - **Pantheon**: Dawn War, Exandria, Greyhawk
 - **Alignment**: NG
@@ -4789,7 +4789,7 @@ Reorx is the god of creation, inspiration, and artisanship, credited with creati
 ---
 
 ## Rillifane Rallathil
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Rillifane_Rallathil) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Rillifane_Rallathil)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Rillifane_Rallathil) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Rillifane_Rallathil)
 
 - **Pantheon**: Elven, Nonhuman
 - **Alignment**: CG
@@ -4865,7 +4865,7 @@ Savras has no currently active temples in Faerûn, and his shrines are few and f
 ---
 
 ## Segojan Earthcaller
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Segojan_Earthcaller) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Segojan_Earthcaller) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Segojan_Earthcaller)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Segojan_Earthcaller) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Segojan_Earthcaller) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Segojan_Earthcaller)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: NG
@@ -4912,7 +4912,7 @@ Sehanine has no holy day but is celebrated by the elves on the night of the deca
 ---
 
 ## Sehanine Moonbow
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Sehanine_Moonbow) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Sehanine_Moonbow)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Sehanine_Moonbow) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Sehanine_Moonbow)
 
 - **Pantheon**: Elven, Nonhuman
 - **Alignment**: CG
@@ -4938,7 +4938,7 @@ Offerings to Sehanine are mostly made from silver, often shaped in a way that is
 ---
 
 ## Sekolah
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Sekolah) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Sekolah)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Sekolah) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Sekolah)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: LE
@@ -4987,7 +4987,7 @@ Milk, a symbol of motherhood, is used in many rites performed by the worshipers 
 ---
 
 ## Semuanya
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Semuanya) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Semuanya)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Semuanya) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Semuanya)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: N
@@ -5024,7 +5024,7 @@ Shar is revered by those who must venture into dark places and so pray to her fo
 ---
 
 ## Shargaas
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Shargaas) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Shargaas)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Shargaas) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Shargaas)
 
 - **Pantheon**: Orc
 - **Alignment**: NE
@@ -5062,7 +5062,7 @@ Gruumsh doesn't always look kindly on acts of subterfuge and indirectness, becau
 ---
 
 ## Sheela Peryroyl
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Sheela_Peryroyl) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Sheela_Peryroyl) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Sheela_Peryroyl)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Sheela_Peryroyl) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Sheela_Peryroyl) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Sheela_Peryroyl)
 
 - **Pantheon**: Halfling
 - **Alignment**: N, NG
@@ -5166,7 +5166,7 @@ Passionate and impulsive, Sirrion is the god of alchemy, transformation, serendi
 ---
 
 ## Skerrit
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Skerrit) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Skerrit)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Skerrit) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Skerrit)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: N
@@ -5177,7 +5177,7 @@ Passionate and impulsive, Sirrion is the god of alchemy, transformation, serendi
 ---
 
 ## Skoraeus Stonebones
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Skoraeus_Stonebones) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Skoraeus_Stonebones) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Skoraeus_Stonebones)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Skoraeus_Stonebones) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Skoraeus_Stonebones) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Skoraeus_Stonebones)
 
 - **Pantheon**: Nonhuman
 - **Alignment**: N
@@ -5212,7 +5212,7 @@ Solinari, the god of good magic, is patron of the Mages of High Sorcery's Order 
 ---
 
 ## Solonor Thelandira
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Solonor_Thelandira) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Solonor_Thelandira) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Solonor_Thelandira)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Solonor_Thelandira) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Solonor_Thelandira) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Solonor_Thelandira)
 
 - **Pantheon**: Elven
 - **Alignment**: CG
@@ -5369,7 +5369,7 @@ Worshipers of Tempus are legion, and his name is often on the lips of soldiers. 
 ---
 
 ## Tharizdun
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Tharizdun) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Tharizdun) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Tharizdun) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Tharizdun)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Tharizdun) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Tharizdun) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Tharizdun) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Tharizdun)
 
 - **Pantheon**: Dawn War, Exandria, Greyhawk
 - **Alignment**: CE
@@ -5805,7 +5805,7 @@ The Traveler asserts that chaos drives evolution and that change makes us strong
 ---
 
 ## Thrym
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Thrym) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Thrym) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Thrym)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Thrym) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Thrym) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Thrym)
 
 - **Pantheon**: Nonhuman, Norse
 - **Alignment**: CE
@@ -5816,7 +5816,7 @@ The Traveler asserts that chaos drives evolution and that change makes us strong
 ---
 
 ## Tiamat
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Tiamat) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Tiamat) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Tiamat) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Tiamat)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Tiamat) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Tiamat) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Tiamat) | [Spelljammer wiki](https://spelljammer.fandom.com/wiki/Tiamat)
 
 - **Pantheon**: Dawn War, Exandria, Nonhuman
 - **Alignment**: LE
@@ -6023,7 +6023,7 @@ There is little in the way of an organized clergy of Umberlee. Her priests roam 
 ---
 
 ## Urdlen
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Urdlen) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Urdlen)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Urdlen) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Urdlen)
 
 - **Pantheon**: Gnome, Gnomish
 - **Alignment**: CE
@@ -6041,7 +6041,7 @@ Gnomes believe that Urdlen exerts influence on their lives when they experience 
 ---
 
 ## Urogalan
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Urogalan) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Urogalan)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Urogalan) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Urogalan)
 
 - **Pantheon**: Halfling
 - **Alignment**: LN
@@ -6091,7 +6091,7 @@ Unlike other halfling deities, Urogalan is surrounded by a cloud of melancholy. 
 ---
 
 ## Vecna
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Vecna) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Vecna) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Vecna) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Vecna)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Vecna) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Vecna) | [Critical Role wiki](https://criticalrole.fandom.com/wiki/Vecna) | [Greyhawk wiki](https://greyhawk.fandom.com/wiki/Vecna)
 
 - **Pantheon**: Dawn War, Exandria, Greyhawk
 - **Alignment**: NE
@@ -6123,7 +6123,7 @@ While Vecna loathes all other gods and wishes to destroy them and become the sol
 ---
 
 ## Vergadain
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Vergadain) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Vergadain)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Vergadain) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Vergadain)
 
 - **Pantheon**: Dwarven
 - **Alignment**: N
@@ -6154,7 +6154,7 @@ Vesh resembles a nude woman with faintly glowing gray skin, long purple hair, an
 ---
 
 ## Vhaeraun
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Vhaeraun) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Vhaeraun)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Vhaeraun) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Vhaeraun)
 
 - **Pantheon**: Drow
 - **Alignment**: CE
@@ -6198,7 +6198,7 @@ Temples of Waukeen resemble guildhalls and often serve as meeting places for tra
 
 ---
 
-## Xalicas
+## [Xalicas](https://criticalrole.fandom.com/wiki/Xalicas)
 
 - **Pantheon**: Exandria
 - **Alignment**: LG
@@ -6227,7 +6227,7 @@ Xalicas is a silver-skinned solar who wears a clean white bandage around her eye
 ---
 
 ## Yondalla
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Yondalla) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Yondalla)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Yondalla) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Yondalla)
 
 - **Pantheon**: Halfling, Nonhuman
 - **Alignment**: LG
@@ -6245,7 +6245,7 @@ To the halflings, Yondalla is responsible for the spring in their step and the b
 ---
 
 ## Yurtrus
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Yurtrus) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Yurtrus)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Yurtrus) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Yurtrus)
 
 - **Pantheon**: Orc
 - **Alignment**: NE
@@ -6338,7 +6338,7 @@ Zehir loathes Erathis and Melora, for he despises life, order, and love above al
 ---
 
 ## Zinzerena
-[D&D wiki](https://dungeonsdragons.fandom.com/wiki/Zinzerena) | [Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Zinzerena)
+[Forgotten Realms wiki](https://forgottenrealms.fandom.com/wiki/Zinzerena) | [D&D wiki](https://dungeonsdragons.fandom.com/wiki/Zinzerena)
 
 - **Pantheon**: Drow
 - **Alignment**: CN

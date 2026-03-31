@@ -15,6 +15,7 @@ def main():
         ('greyhawk', os.path.join(base_dir, 'greyhawk-deities.csv'), 'deity', 'url'),
         ('spelljammer', os.path.join(base_dir, 'spelljammer-deities.csv'), 'deity', 'url'),
         ('wikipedia', os.path.join(base_dir, 'wikipedia-deities.csv'), 'name', 'link'),
+        ('other', os.path.join(base_dir, 'deities-missing-link.csv'), 'Deity Name', 'Other Link'),
     ]
 
     combined_data = []
